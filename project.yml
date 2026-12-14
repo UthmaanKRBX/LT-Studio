@@ -11,9 +11,8 @@ targets:
     info:
       path: Info.plist
       properties:
-      CFBundleDisplayName: "LT-Studio"
         UILaunchStoryboardName: ""
         NSCameraUsageDescription: "Used to record your facecam."
-        NSMicrophoneUsageDescription: "Used to record your voice."
+        NSMicrophoneUsageDescription: "Yo! we need to record your voice tho.."
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
