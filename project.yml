@@ -1,4 +1,4 @@
-name: LT-Studio
+name: MyScreenRecorder
 options:
   bundleIdPrefix: com.custom
 targets:
@@ -11,6 +11,7 @@ targets:
     info:
       path: Info.plist
       properties:
+      CFBundleDisplayName: "LT-Studio"
         UILaunchStoryboardName: ""
         NSCameraUsageDescription: "Used to record your facecam."
         NSMicrophoneUsageDescription: "Used to record your voice."
